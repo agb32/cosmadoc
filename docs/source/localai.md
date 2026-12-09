@@ -1,6 +1,6 @@
 # Local LLM Inference on COSMA
 
-COSMA now has an experimental local AI service, giving users access to open-weight LLMs for basic chat use and agentic coding.
+COSMA now has an experimental local AI service based on Open WebUI, giving users access to open-weight LLMs for basic chat use and agentic coding.
 
 ## Signing Up
 
