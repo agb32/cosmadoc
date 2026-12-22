@@ -199,6 +199,28 @@ flux reconcile helmrelease jupyterhub -n jupyterhub --force
 
 The new profile becomes available to users when they launch JupyterHub from Moodle.
 
+# Openstack API
+
+As an Azimuth user, you will have access to the Openstack API.  To set this up:
+1. Create a workstation appliance
+2. Open the graphical desktop (Guacamole)
+3. Start firefox and nagivate to vip.cosma.dur.ac.uk
+4. Select Identity -> application credentials -> generate application credential
+5. Use the default options, and "Create"
+6. Download the openrc file.
+7. In a terminal, source the openrc file
+8. sudo apt install python3-openstackclient python3-manilaclient
+9. You can now use the openstack API, e.g. openstack server list, etc.
+
+Examples of openstack commands
+- openstack server list
+- openstack share list
+- openstack share show UUID
+- openstack share quota show UUID
+
+
+
 # Limitations
 
 The DACF is still under active development, so you may encounter issues or bugs in JupyterHub. Please let us know if you come across anything unexpected while deploying or running your courses on the Azimuth cloud.
+
