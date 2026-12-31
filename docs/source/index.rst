@@ -21,6 +21,10 @@ Modelling and Analysis.
  
 For an overview of the system, see :doc:`cosma` and :doc:`facilities`.
 
+.. warning::
+
+   No AI agents over the holiday period please.  PI access (and
+   nominees) only over the days of Christmas and New Year.
 
 .. note::
 
