@@ -6,8 +6,8 @@ You can edit files on COSMA in two ways:
   works from any computer with SSH, needs nothing installed, and is quick for
   small changes.
 - **In an editor on your own computer** that works on COSMA's files over SSH,
-  such as [VS Code](vscode.md).  This gives you a familiar graphical editor,
-  with the files and the terminal on COSMA.
+  such as [VS Code](vscode.md).  This gives you a graphical editor,
+  with the files and (possibly) a terminal on COSMA.
 
 There is no single right choice.  Many people use both: VS Code for writing
 code, and a terminal editor for quick changes to job scripts and settings.

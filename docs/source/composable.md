@@ -6,7 +6,7 @@ COSMA has two composable systems to allow experimentation with composability, i.
 
 A Liqid system installed in 2021 has 3 nodes (including a direct access node) to which both GPU and RAM can be composed upon demand (i.e. a request to cosma-support).
 
-The GPUs are NVIDIA A100-40GB.  There are 3 GPUs which can be configured between the nodes.  Typically, we compose one GPU per node.  To request a GPU in a batch script on `cosma8-shm` or `hardwarelab-gpu`, add `#SBATCH --gres=gpu:1` (see [GPU jobs](gpujobs.md) and the [GPU page](gpu.md) for details).
+The GPUs are NVIDIA A100-40GB.  There are 3 GPUs which can be configured between the nodes.  Typically, we compose one GPU per node.  To request a GPU in a batch script on `cosma8-shm` or `hardwarelab-gpu`, add `#SBATCH --gres=gpu:1` while other GPUs may require `#SBATCH --constraint=gpu` (see [GPU jobs](gpujobs.md) and the [GPU page](gpu.md) for details).
 
 The composed RAM is also usually shared between the nodes and presented as swap space.
 

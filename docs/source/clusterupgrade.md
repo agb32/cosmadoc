@@ -1,6 +1,6 @@
 # Rocky9 Cluster upgrade
 
-COSMA was upgraded to Rocky Linux 9 in July 2024 (currently Rocky Linux 9.8).
+COSMA was upgraded to Rocky Linux 9 in July 2024.
 
 For the original upgrade announcement, see the [Rocky 9 upgrade emails](rocky9email.md).
 

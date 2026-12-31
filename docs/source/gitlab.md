@@ -6,6 +6,8 @@ repositories, sharing code within a group, and reviewing changes.  It is
 useful for code that should stay within COSMA's community rather than on a
 public site such as GitHub.
 
+Please only use this if you have a good reason not to use a public site (e.g. gitlab.com or github.com).  Please do not store large binary files within your repositories.
+
 ## Getting an account
 
 Accounts are set up by COSMA staff.  Email cosma-support@durham.ac.uk to ask

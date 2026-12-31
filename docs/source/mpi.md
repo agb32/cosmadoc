@@ -1,7 +1,7 @@
 # MPI
 
 MPI is the standard way for a program to run as many processes ("ranks")
-that work together, on one node or many.  This page covers which MPI library
+that work together, on one node or many.  This page covers which MPI libraries
 to use on COSMA, how to build and run MPI programs, and how to place ranks
 and threads on cores for good performance.  See also the
 [code-specific information](issues.md) page for hints about particular codes.
@@ -17,9 +17,9 @@ and threads on cores for good performance.  See also the
 
 These module combinations load together.  Each starts with a compiler, then an MPI.
 
-- **GNU with Open MPI** is the usual choice, and the one most libraries on
+- **Intel compiler with Open MPI** is the usually recommended choice, and the one most libraries on
   COSMA are built for.  For the best stability, use the latest Open MPI with
-  the matching latest compiler.
+  the matching latest compiler.  The GNU compilers also work well, though typically codes compiled offer lower performance than with the Intel compiler.
 - **Intel MPI** goes with the Intel compilers.  The newer `intel_comp` modules
   only add the compiler and MPI modules to the search path: you then load
   `compiler-rt tbb compiler` for the compiler, and `mpi` for Intel MPI.  `umf`
@@ -65,7 +65,7 @@ allocation from Slurm, so you do not need to give it a host list:
 
 module purge
 module load gnu_comp/14.1.0 openmpi/5.0.3
-export TMPDIR=/tmp
+export TMPDIR=/tmp #optional, depending on circumstance
 
 mpirun ./myprogram
 ```
@@ -76,7 +76,7 @@ mpirun ./myprogram
 - **Set `TMPDIR=/tmp`.**  If `TMPDIR` points to your home or app space, which
   are network file systems, Open MPI warns that its shared-memory files are on
   a network file system, and may run slowly.
-- `mpirun` with no `-np` starts one rank per task in the allocation.  Give
+- `mpirun` with no `-np` starts one MPI rank per Slurm task in the allocation.  Give
   `-np` to start fewer.
 
 For more complete job scripts, including hybrid MPI and OpenMP jobs, see

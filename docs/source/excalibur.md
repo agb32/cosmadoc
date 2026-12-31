@@ -22,7 +22,7 @@ COSMA has an MI100 GPU in server `ga004` (see [AMD GPUs](amdgpu.md) and [GPU job
 
 There were also six AMD MI50 GPUs hosted in the `ga003` server, now decommissioned. These were interlinked with a 4x and 2x InfinityFabric link between the GPUs, to enable direct data transfer. Newer MI GPUs are available instead.
 
-Relevant GPU programming software (ROCm) is available as the `hipcc` module (`module available hipcc`).  The AMD AOCC compiler is only available among the older modules: run `module load old-modules`, then `module avail aocc_comp` (the newest is `aocc_comp/5.2.0`).
+Relevant GPU programming software (ROCm) is available as the `hipcc` module (`module available hipcc`).  The AMD AOCC compiler is only available among the older modules: run `module load old-modules`, then `module avail aocc_comp`.
 
 The `amd-smi` (or `rocm-smi`) command provides information about the GPUs.
 

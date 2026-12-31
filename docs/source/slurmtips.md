@@ -77,7 +77,7 @@ The `B:` sends the signal to the batch script itself, which needs to run your pr
 | ---- | ------- |
 | Hold a pending job | `scontrol hold JOBID` |
 | Release it | `scontrol release JOBID` |
-| Shorten its time limit | `scontrol update JobId=JOBID TimeLimit=01:00:00` (users cannot extend a running job's time limit; contact [cosma-support](contact.md)) |
+| Shorten its time limit | `scontrol update JobId=JOBID TimeLimit=01:00:00` (users cannot extend the time limit of a running job; contact [cosma-support](contact.md)) |
 | Change its name | `scontrol update JobId=JOBID JobName=newname` |
 | Cancel all of your jobs | `scancel --me` |
 | Cancel your jobs by name | `scancel --me --name=myjob` |

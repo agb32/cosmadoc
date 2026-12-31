@@ -18,7 +18,7 @@ This provides an opportunity to run uninterrupted production workloads or benchm
 | ----- | ---- | -------- | -------- |
 | `hardwarelab-gpu` | ga008 | 96 cores, 4x AMD MI300A | durham, do016, do017, do018 |
 | `hardwarelab-gpu` | gn004 | 64 cores (Intel), 1x NVIDIA H100 NVL | durham, do016, do017, do018 |
-| `hardwarelab-gpu` | gn005 | 128 cores / 256 threads (AMD Turin), 1x NVIDIA RTX PRO 6000 | durham, do016, do017, do018 |
+| `hardwarelab-gpu` | gn005 | 256 cores / 512 threads (AMD Turin), 1x NVIDIA RTX PRO 6000 | durham, do016, do017, do018 |
 | `hardwarelab-gpu` | mad06 | 128 cores (AMD Milan-X), NVIDIA A100 | durham, do016, do017, do018 |
 | `hardwarelab-cpu` | gi001 | 112 cores (Intel Sapphire Rapids) | durham, do025 |
 | `hardwarelab-cpu` | mad11 | 256 cores (Intel Sierra Forest) | durham, do025 |

@@ -27,11 +27,12 @@ also exist; ask cosma-support if none fits):
 | `do017` | Intel GPUs |
 | `do018` | AMD GPUs (MI100, MI210, MI300A and MI300X) |
 | `do023` | The Tenstorrent RISC-V system |
+| 'do025' | HPC Hardware Lab mixed queues |
 | `dr004` | DiRAC training |
 
 ## Which account to use for jobs
 
 If you belong to more than one project, choose the one to charge each job to
-with `-A`, for example `#SBATCH -A dp004`.  `mybalance` lists your DiRAC
+with `-A`, for example `#SBATCH -A dp004`.  `mybalance` or 'squota' lists your DiRAC
 projects, with each one's allocation this quarter and how much has been used
 (see the [FAQ](faq.md#how-do-i-check-my-project-s-allocation)).

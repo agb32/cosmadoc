@@ -45,7 +45,7 @@ The main queues have variants that use the same nodes, with different limits and
 | ------- | ----------- | ------------ | -------- | -------------- |
 | Normal | `cosma8`, `cosma7` | 3 days | Normal | Projects with time on the system |
 | `-prince` | `cosma8-prince`, `cosma7-rp-prince` | 30 days | Highest | By request only |
-| `-pauper` | `cosma8-pauper`, `cosma7-pauper` | 1 day (3 days for `-rome`/`-milan`) | Lowest | Projects with time on the system |
+| `-pauper` | `cosma8-pauper`, `cosma7-pauper` | 1 day | Lowest | Projects with time on the system |
 | `-serial` | `cosma8-serial` | 3 days | Normal | As `cosma8`, sharing nodes |
 | `-rome`, `-milan` | `cosma8-rome-pauper` | 3 days | As above | As above, using one type of node |
 | `-test` | `cosma8-test` | 3 to 30 days | High | Restricted to the `dphsprog` group |
@@ -153,7 +153,7 @@ Some nodes can be used directly with ssh from a login node, for testing and deve
 | gn001 | 6x NVIDIA V100 GPUs, 768GB RAM |
 | gn002 | NVIDIA Grace Hopper (ARM), like the `gracehopper` node |
 | gn004 | 64 cores, 510GB RAM, 1x NVIDIA H100 NVL.  Overnight, it is in the `hardwarelab-gpu` queue |
-| gn005 | 128 cores (256 threads), 2.3TB RAM, 1x NVIDIA RTX PRO 6000.  Overnight, it is in the `hardwarelab-gpu` queue |
+| gn005 | 256 cores (512 threads), 2.3TB RAM, 1x NVIDIA RTX PRO 6000.  Overnight, it is in the `hardwarelab-gpu` queue |
 | mad06 | 128 cores, 1TB RAM, AMD Milan-X with a large (768MB) L3 cache, and an A100 GPU.  Overnight, it is in the `hardwarelab-gpu` queue |
 | ga008 | 96 cores, 510GB RAM, 4x AMD MI300A.  Overnight, it is in the `hardwarelab-gpu` queue |
 | gi001 | 112 cores, 500GB RAM, Intel Sapphire Rapids.  Overnight, it is in the `hardwarelab-cpu` queue |

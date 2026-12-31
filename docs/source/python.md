@@ -1,11 +1,15 @@
 # Python
 
-Python on COSMA comes from modules.  You install the packages you need
+There are a number of different Python versions available on COSMA.  You can see these using the `module available python` and `module available anaconda` commands.  To select one of these, you can `module load python/VERSION`.  At this point, running the `python` command (or in some cases `python3`) will give you your selected Python interpreter.
+
+After selecting the version you want to use, you then install the packages you need
 yourself, in a virtual environment (or a conda environment) in your app
 space.  This page covers choosing a Python, installing packages, running
 Python in batch jobs, making it faster, and common problems.
 
 ## Python versions
+
+(updated November 2026, use the `module avail python` command to see latest versions).
 
 | Module | Python | Notes |
 | ------ | ------ | ----- |
@@ -78,8 +82,8 @@ including `nbodykit` and its dependencies.
 To use them with Python 3.12.4:
 
 ```
-module load python/3.12.4 gnu_comp/14.1.0 openmpi/5.0.3 parallel_hdf5/1.12.3
-source /cosma/apps/PROJECT/USER/venvs/myenv/bin/activate
+module load gnu_comp/14.1.0 openmpi/5.0.3 parallel_hdf5/1.12.3
+source /cosma/apps/PROJECT/USER/venvs/myenv/bin/activate #Your pre-existing venv
 W=/cosma/local/python-wheels/3.12.4/openmpi-5.0.3-hdf5-1.12.3
 pip install $W/mpi4py-3.1.6-cp312-cp312-linux_x86_64.whl
 pip install $W/h5py-3.11.0-cp312-cp312-linux_x86_64.whl
@@ -106,7 +110,7 @@ using the copy of HDF5 bundled with the standard `h5py`:
 
 ```
 module load python/3.12.4 gnu_comp/14.1.0 hdf5/1.14.4
-source /cosma/apps/PROJECT/USER/venvs/myenv/bin/activate
+source /cosma/apps/PROJECT/USER/venvs/myenv/bin/activate # Your pre-existing venv
 pip install --no-binary=h5py h5py
 ```
 
@@ -115,6 +119,13 @@ confirms which HDF5 it uses.
 
 Most packages, including `numpy`, `scipy` and the standard `h5py`, are
 available as pre-built wheels from PyPI and need no compiler.
+
+It is usually best to use the compiler that the Python interpreter you are using
+was compiled with.  To find that out, start the Python interpreter, and the information
+lines will tell you which compiler to use.
+
+Other compilers may offer improved performance, and you can experiment with these.
+
 
 ## Using conda
 
@@ -200,6 +211,7 @@ detail for Python code.
 - **Use processes for parallel work**: in normal Python, threads do not run
   Python code at the same time.  `multiprocessing`, a job array, or Numba
   avoid this limit.
+- **Link to a good BLAS library**: e.g. that provided by MKL.
 
 For more, see the Python section of
 [optimising code with agents](agents-optimisation.md#python), which applies

@@ -26,7 +26,7 @@ For current live node states, run `sinfo -s`.  For daytime SSH / overnight Slurm
 | A30 | Ampere | 5.2 | 24 | 933 | CUDA |
 | A100 | Ampere | 9.7 | 40 | 1555 | CUDA |
 | GH200 | Hopper | 34 | 96 | 4000 | CUDA |
-| H100 NVL | Hopper | 34 | 94 | 3938 | CUDA |
+| H100 PCIe | Hopper | 34 | 94 | 3938 | CUDA |
 | RTX PRO 6000 | Blackwell | 2 (126 FP32) | 96 | 1790 | CUDA |
 | MI100 | CDNA | 11.5 | 32 | 1200 | HIP |
 | MI210 | CDNA2 | 22.6 | 64 | 1600 | HIP |
@@ -88,7 +88,7 @@ For current live node states, run `sinfo -s`.  For daytime SSH / overnight Slurm
 | do018 | AMD GPUs (MI100, MI210, MI300X, MI300A) |
 | do009 | DINE, miscellaneous |
 | do025 | CPU Compute Lab (`hardwarelab-cpu`, `cosma7-shm2`) |
-| durham | Durham ICC users (access to `hardwarelab-gpu`, `hardwarelab-cpu`, `dine2`, `cosma8-shm`) |
+| durham | Durham ICC users (access to 'cosma5', `hardwarelab-gpu`, `hardwarelab-cpu`, `dine2`, `cosma8-shm`) |
 
 ## Access/Useful Commands
 
@@ -103,7 +103,7 @@ scontrol show partition=<partition_name> | grep AllowAccounts
 ### Check access permissions
 ```bash
 id # show groups you belong to
-scontrol show partition=cosma8-shm | grep AllowAccounts # show accounts allowed on a partition
+scontrol show partition | grep AllowAccounts # show accounts which can use partitions (optionally, specify a partition)
 ```
 
 ### GPU Availability:

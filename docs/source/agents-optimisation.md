@@ -167,7 +167,7 @@ the arithmetic.  Signs of this are a low number of instructions per cycle in
   With Intel MPI, `numactl` must go after `mpirun`, so that it applies to each
   rank.
 - **Load balance.**  If most ranks wait for a few, the code is only as fast as
-  the slowest.  Per-rank timings or Scalasca show this.
+  the slowest.  Per-rank timings, Linaro MAP or Scalasca show this.
 - **Communication.**  Fewer, larger messages are faster than many small ones,
   and collective operations (such as `MPI_Allreduce`) are usually faster than
   the same thing written by hand.  Overlapping communication with computation
@@ -288,7 +288,7 @@ calculation.
 - **Repeated set-up costs**, such as FFT plans or compiled kernels that are
   made again in every run, which can be saved and reused.
 - **Load imbalance**, where most ranks or threads wait for the slowest one.
-  Scalasca and per-rank timings show this.
+  MAP, Scalasca and per-rank timings show this.
 - **Precision.**  Using double precision where single precision would be
   accurate enough can halve memory use and speed up memory-bound code, but
   the agent must check the effect on accuracy, not assume it.

@@ -22,7 +22,7 @@ The Hardware Lab features the following systems and technologies:
   - [Advanced ARM systems](#arm-systems)
 - [Composable Infrastructure](#composable-infrastructure)  
 - [Rockport Network Fabric](#rockport-network-fabric)  
-- [Quantum Annealing (expired)](#dwave-quantum)  
+- [Quantum Annealing, DWAVE (expired)](#dwave-quantum)  
 - [Storage Lab](#storage-lab)
 - [Solar Power](#solar)
 - [Immersion Cooling](#immersion-cooling)
@@ -37,7 +37,7 @@ DINE and DINE2 are experimental test clusters for exploring new hardware and net
 
 ![DINE](images/dine.png)
 
-[DINE](dine.md) has 18 nodes currently in use (`bluefield1` partition), each containing an NVIDIA BlueField-2 Data Processing Unit, with HDR200 InfiniBand connectivity.  
+[DINE](dine.md) has 18 nodes (originally 16, then 24) currently in use (`bluefield1` partition), each containing an NVIDIA BlueField-2 Data Processing Unit, with HDR200 InfiniBand connectivity.  
 It was previously equipped with BlueField1 and Rockport network cards.
 To use this facility, join the do009 project and submit jobs to the `bluefield1` Slurm partition.  
 
@@ -55,7 +55,7 @@ We have multiple generations of [AMD MI GPU](amdgpu.md):
 - MI300A
 - MI300X
 
-The `cosma8-shm2` partition contains an AMD MI100 node (`ga004`) and a dual-MI210 node (`ga006`).  To select a particular GPU, use `--gres=gpu:instinct_mi210:1`, `--nodelist` or `--exclude` (see [GPU jobs](gpujobs.md)).
+The `cosma8-shm2` partition contains an AMD MI100 node (`ga004`) and a dual-MI210 node (`ga006`).  To select a particular GPU, use e.g. `--gres=gpu:instinct_mi210:1`, `--nodelist` or `--exclude` (see [GPU jobs](gpujobs.md)).
 
 For the MI300X GPUs, submit to the `mi300x` queue (node `ga007`).  For the MI300A GPUs (`ga008`), ssh directly from a login node during the day, submit to the `mi300a` queue (up to 2 hours), or submit to the `hardwarelab-gpu` queue overnight.
 
@@ -95,7 +95,7 @@ Tenstorrent cards are designed specifically for AI and machine-learning workload
 
 We host NVIDIA Grace ARM CPUs (`gn002` and `gn003`).
 
-Another ARM CPU ([Fujitsu Monaka](monaka.md)) will shortly be available for testing (early 2027).
+Another ARM CPU from a leading manufacturer will shortly be available for testing (early 2027).
 
 ## Storage lab
 

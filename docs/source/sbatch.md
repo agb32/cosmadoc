@@ -42,7 +42,7 @@ Some common patterns are:
 
 ### Threads and CPUs
 
-On COSMA, Slurm allocates whole cores, and most cores have two hardware threads (exceptions include ARM `gn003`, `mad01` and E-core `mad11`, which have one).  On two-thread cores, a job with `--cpus-per-task=4` gets 4 cores but can see 8 threads, so programs that use `nproc` to choose how many threads to start will start 8.
+On COSMA, Slurm allocates whole cores, and most cores have two hardware threads (exceptions include ARM `gn003` and `mad01`, which have one).  On two-thread cores, a job with `--cpus-per-task=4` gets 4 cores but can see 8 threads, so programs that use `nproc` to choose how many threads to start will start 8.
 
 To run one thread on each core, set the number of threads yourself:
 

@@ -159,7 +159,7 @@ The `--map-by` option gives each task its own block of cores.  Set `--cpus-per-t
 | `cosma7`, `cosma7-rp` | 28 | 14 |
 | `cosma5` | 256 | 128 |
 
-Most cores on COSMA have two hardware threads (exceptions include ARM `gn003`, `mad01` and E-core `mad11`, which have one), so a program that counts the available CPUs itself will usually see twice as many.  Setting `OMP_NUM_THREADS` avoids this.  See [threads and CPUs](sbatch.md#threads-and-cpus), and [MPI hints](mpi.md) for more on pinning.
+Most cores on COSMA have two hardware threads (exceptions include ARM `gn003` and `mad01`, which have one), so a program that counts the available CPUs itself will usually see twice as many.  Setting `OMP_NUM_THREADS` avoids this.  See [threads and CPUs](sbatch.md#threads-and-cpus), and [MPI hints](mpi.md) for more on pinning.
 
 To use only some of the cores on each node, for example to give each task more memory, use fewer tasks per node.  For example, for 8 tasks with 2 cores each on 32 COSMA7 nodes:
 

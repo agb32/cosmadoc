@@ -106,7 +106,7 @@ VNC also gives a remote desktop.  The usual steps are:
    ```
 
 2. On your own computer, forward VNC's port (5900 plus `N`) through SSH, and
-   connect a VNC viewer to it.  For example, for display 2 on login7a:
+   connect a VNC viewer to it.  For example, for display 2 on login7a (using vncserver :2):
 
    ```
    ssh -N -L 5900:localhost:5902 USER@login7a.cosma.dur.ac.uk

@@ -91,7 +91,7 @@ The nodes were connected via Mellanox FDR10 Infiniband switches in a 2:1 blockin
 
 ![COSMA7](images/cosma7_1.jpg)
 
-COSMA7 has 442 active compute nodes (220 in `cosma7` and 222 in `cosma7-rp`), each with 512GB RAM and 28 cores (2x Intel Xeon Gold 5120 CPU @ 2.20GHz). The CPU is based on the Skylake architecture.
+COSMA7 has 442 active compute nodes (220 in `cosma7` and 222 in `cosma7-rp`, originally 452 in a single partition), each with 512GB RAM and 28 cores (2x Intel Xeon Gold 5120 CPU @ 2.20GHz). The CPU is based on the Skylake architecture.
 
 A single job can only span half of COSMA7. This is because one half (220 nodes) uses a Mellanox EDR InfiniBand fabric, while the other half (222 nodes) uses a Rockport switchless Ethernet fabric.
 

@@ -1,4 +1,4 @@
-# Contact and getting help
+# Contacting COSMA-SUPPORT and getting help
 
 ## Before you ask
 
@@ -16,7 +16,7 @@ Email **cosma-support@durham.ac.uk** for technical questions about COSMA:
 problems with logging in, jobs, software, modules or storage, and requests for
 software to be installed.
 
-A clear request gets a quicker answer.  Please include:
+A clear request gets a quicker answer.  It might be relevant to include:
 
 - your **COSMA username**;
 - the **login node** you were using (`hostname`), or the **job ID**;
@@ -38,7 +38,7 @@ dirac-support@epcc.ed.ac.uk.
 ## Feedback
 
 If you find something in these pages that is wrong, out of date or unclear,
-please tell cosma-support.  We are also happy to hear about your
+please make a merge request on github, or tell cosma-support.  We are also happy to hear about your
 achievements with COSMA, such as papers, results and images, which we can help
 to publicise.
 
@@ -50,10 +50,10 @@ locations are at the bottom of the
 
 ## COSMA support staff
 
-COSMA is run by a small team, led by Dr. Alastair Basden:
+COSMA is run by a small team, led by Prof. Alastair Basden:
 
-- [Dr. Alastair Basden](https://www.durham.ac.uk/staff/a-g-basden/), HPC Technical Manager, OCW220, 0191 334 2229, 07771 335593
-- [Mr. Richard Regan](https://www.durham.ac.uk/staff/richard-regan/), DiRAC Manager, OCW220, 0191 334 3632
-- [Dr. Paul Walker](https://www.durham.ac.uk/staff/paul-a-walker/), Technical Manager, PH-321
-- [Dr. Mark Lovell](https://www.durham.ac.uk/staff/m-r-lovell/), Technical Manager, PH-321
+- [Prof. Alastair Basden](https://www.durham.ac.uk/staff/a-g-basden/), Director of COSMA HPC, PH317, 0191 334 2229, 07771 335593
+- [Mr. Richard Regan](https://www.durham.ac.uk/staff/richard-regan/), DiRAC Manager, PH315, 0191 334 3632
+- [Dr. Paul Walker](https://www.durham.ac.uk/staff/paul-a-walker/), Technical Manager, PH321
+- [Dr. Mark Lovell](https://www.durham.ac.uk/staff/m-r-lovell/), Technical Manager, PH321
 - [Mr. Billy Carlyle](https://www.durham.ac.uk/staff/billy-carlyle/), Technical Manager, OCW220

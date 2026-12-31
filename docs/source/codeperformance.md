@@ -8,23 +8,7 @@ The [SHAREing project](https://shareing-dri.github.io/assessment) also offers a 
 
 Please fill out the form and submit your code!
 
-This page describes the profiling and performance tools on COSMA: which to use for which question, how to load each one, and a tested example of running it.  For finding bugs and crashes, see [debugging](debugging.md).
-
-## Which tool to use
-
-| Question | Start with |
-| -------- | ---------- |
-| Where does my program spend its time? | [perf](#perf), or [VTune](#vtune) for more detail |
-| Is my code limited by memory bandwidth or by computation? | [LIKWID](#likwid) |
-| Are my loops vectorised, and why not? | [Advisor](#advisor), or the compiler's own report (see [vectorisation reports](#vectorisation-reports)) |
-| How is time split between computation and MPI communication? | [Score-P](#score-p) with [Scalasca](#scalasca) |
-| What does my MPI program do over time? | [Score-P](#score-p) traces, viewed in [Vampir](#vampir) |
-| How much file I/O does my job do, and how? | [Darshan](#darshan) |
-| Which function is slow, in a simple serial program? | [gprof](#gprof) or [gperftools](#gperftools) |
-| Is my program using the AMD CPUs well? | [AMD uProf](#uprof) |
-| Where is my Python program slow? | `cProfile`, `py-spy` or `line_profiler` (see [Python](python.md)) |
-
-Whatever the tool, measure on the kind of node your program will run on, in a batch job.  Timings on a login node are affected by everyone else using it, and the login node may have a [different CPU](facilities.md#compiling-for-each-system) from the compute nodes.
+The following tools are available on COSMA for profiling/benchmarking/etc.  
 
 ## Summary of tools
 
@@ -46,6 +30,24 @@ Whatever the tool, measure on the kind of node your program will run on, in a ba
 | [Scalasca](https://www.scalasca.org/scalasca/software/scalasca-2.x/documentation.html) | Analyses Score-P measurements of parallel programs, including waiting time in MPI. |
 | [Vampir](https://tu-dresden.de/zih/forschung/ressourcen/dateien/projekte/vampir/dateien/Vampir-User-Manual.pdf?lang=en) | Interactive trace-visualisation tool for exploring event traces at any level of detail. |
 | [Darshan](https://www.mcs.anl.gov/research/projects/darshan/docs/darshan3-runtime.html) | I/O characterisation tool that captures POSIX, MPI-IO and HDF5 I/O behaviours. |
+
+
+## Which tool to use
+
+| Question | Start with |
+| -------- | ---------- |
+| Where does my program spend its time? | [perf](#perf), or [VTune](#vtune) for more detail |
+| Is my code limited by memory bandwidth or by computation? | [LIKWID](#likwid) |
+| Are my loops vectorised, and why not? | [Advisor](#advisor), or the compiler's own report (see [vectorisation reports](#vectorisation-reports)) |
+| How is time split between computation and MPI communication? | [Score-P](#score-p) with [Scalasca](#scalasca) |
+| What does my MPI program do over time? | [Score-P](#score-p) traces, viewed in [Vampir](#vampir) |
+| How much file I/O does my job do, and how? | [Darshan](#darshan) |
+| Which function is slow, in a simple serial program? | [gprof](#gprof) or [gperftools](#gperftools) |
+| Is my program using the AMD CPUs well? | [AMD uProf](#uprof) |
+| Where is my Python program slow? | `cProfile`, `py-spy` or `line_profiler` (see [Python](python.md)) |
+
+Whatever the tool, measure on the kind of node your program will run on, in a batch job.  Timings on a login node are affected by everyone else using it, and the login node may have a [different CPU](facilities.md#compiling-for-each-system) from the compute nodes.
+
 
 ## Modules
 

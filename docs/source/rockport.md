@@ -4,7 +4,7 @@ Half of COSMA7 now has a [Rockport](https://www.cerio.io) Ethernet network fabri
 
 This is available for anyone with an active DiRAC project on COSMA7 to use. Please ask if you are unsure (or just try to use it).
 
-Please note, COSMA7 nodes have 28 cores and 512GB RAM each. The `cosma7` partition has 220 nodes and the `cosma7-rp` (Rockport) partition has 222 nodes.
+Please note, COSMA7 nodes have 28 cores and 512GB RAM each. The `cosma7` partition has 220 nodes and the `cosma7-rp` (Rockport) partition has 222 nodes (decreasing over time as nodes die).
 
 This is exploratory and will allow us to benchmark and explore this technology for use in future DiRAC procurements.
 

@@ -130,6 +130,8 @@ The current recommended setup is given on the [swift pages](swift.md).
 
 DDT is available via `module load allinea/ddt/25.1.1` (the older default `23.1.0` does not start on Rocky Linux 9). See [debugging](debugging.md#linaro-ddt) and [code performance](codeperformance.md#allinea) for details.
 
+Profiles collected during the commissioning period are available in the commissioning report.
+
 ### Slurm batch scripts
 
 See [Slurm](slurm.md) and [running your first job](firstjob.md).
@@ -147,6 +149,10 @@ Jobs failing with `UCX ERROR: ibv_reg_mr`
 Try setting the following option in your Slurm batch script (note, this may impact performance):
 
     export UCX_IB_REG_METHODS=direct
+
+Jobs failing with Bus Error while writing files
+
+This is potentially due to a bug in Lustre 2.12.6. A possible solution is to reduce memory usage. We cannot yet upgrade to newer versions of Lustre, as these have been tested and found to be unstable on COSMA (including 2.12.8 and 2.12.9).
 
 Please let us know if there is something you would like added.
 

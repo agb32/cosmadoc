@@ -4,7 +4,7 @@ COSMA accounts are requested through
 [SAFE](https://safe.epcc.ed.ac.uk/dirac/), the website used to manage
 accounts on all DiRAC systems.  Getting an account takes four steps:
 
-1. **Get ready**: make an SSH key, and find out your project code.
+1. **Get ready**: [make an SSH key](sshkey.md), and find out your project code from the project PI.
 2. **Create a SAFE account**, if you do not already have one.
 3. **Request a COSMA login account** on SAFE, for your project.
 4. **Wait for approval**, first by your project's PI or manager, then by COSMA
@@ -78,7 +78,7 @@ log in and go to [step 3](#request-a-cosma-login-account).
 
 3. Select **cosma: The Durham COSMA machine**, not COSMOS or another DiRAC
    system, and click **Next**.  The policies listed should all have ticks; a
-   cross means something, such as a missing SSH key, must be fixed first.
+   cross means that something (such as a missing SSH key) must be fixed first.
 
    ![Choosing the COSMA machine](images/account9.png)
 
@@ -98,8 +98,7 @@ Two things happen before you can log in:
 1. Your project's **PI or a project manager** approves your request.  Make sure
    they know who you are and expect your request, especially for DiRAC
    projects.
-2. **COSMA staff** create your account and add your SSH key.  This is done by
-   hand, so it can take a little while, depending on how busy they are.
+2. **COSMA staff** create your account and add your SSH key.  This is authorised manually, so it can take a little while, depending on how busy they are.
 
 You then receive a **welcome email** with your username and a first
 password.
@@ -109,13 +108,13 @@ password.
 Log in as described in [SSH access](ssh.md), for example:
 
 ```
-ssh USER@login8b.cosma.dur.ac.uk
+ssh USER@login8.cosma.dur.ac.uk
 ```
 
 You will be asked for your SSH key passphrase, then your COSMA password.  The
 first time, you must change the password straight away: enter the password
-from the email twice (once to log in, once as your current password), then
-your new password twice.  See
+from your welcome email twice (once to log in, once to start the password reset process), then
+your new password twice (ideally at least 16 characters and 2 character classes - upper, lower, numeric, symbol).  See
 [logging in for the first time](ssh.md#logging-in-for-the-first-time).
 
 ## What next
@@ -133,7 +132,7 @@ your new password twice.  See
 
 Use the same SAFE login to:
 
-- **reset your COSMA password** or **add a new SSH key**: Login accounts, then
+- **request a reset of your COSMA password** or **add a new SSH key**: Login accounts, then
   your COSMA account (see
   [forgotten passphrase or password](ssh.md#forgotten-passphrase-or-password));
 - **join another project**: COSMA allows only one account per person, so

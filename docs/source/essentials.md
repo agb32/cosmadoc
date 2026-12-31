@@ -1,7 +1,11 @@
+# DiRAC user training
+
+The [DiRAC Training Academy](https://dirac.ac.uk/training/) offers a wide range of courses suitable for HPC users.  Please explore the available courses.
+
 # The DiRAC Essentials Test
 
 DiRAC asks researchers who use its facilities, including COSMA, to take the
-**DiRAC Essentials Test**: a short online test of the basic computing skills
+[**DiRAC Essentials Test**](https://github.com/DiRAC-HPC/Essentials-Level): a short online test of the basic computing skills
 needed to use an HPC system well.  It replaced the earlier DiRAC "Driving
 Test", first run in 2013.
 
@@ -35,7 +39,7 @@ in more advanced equipment.
 ## Taking the test
 
 Details of the test and the course material are on the
-[DiRAC training pages](https://dirac.ac.uk/training/).  If you cannot find the
+[DiRAC Github pages](https://github.com/DiRAC-HPC/Essentials-Level).  If you cannot find the
 test there, or are not sure whether you need to take it, ask your supervisor
 or cosma-support.
 

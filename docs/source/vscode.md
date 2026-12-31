@@ -32,7 +32,7 @@ Then add this to `~/.ssh/config`, changing USERNAME, the key and the login node 
 
 ```
 Host cosma8
-    HostName login8b.cosma.dur.ac.uk
+    HostName login8.cosma.dur.ac.uk
     User USERNAME
     IdentityFile ~/.ssh/id_ed25519
     IdentitiesOnly yes
@@ -307,7 +307,7 @@ COSMA already provides a specific storage space more appropriate for this kind o
 
 For this, change the local VS Code setting `remote.SSH.serverInstallPath` to decide where the server is installed. To open the **local user** settings:
 
-- Open the Command Palette (`Ctrl+Shift+P` on Windows/Linux or `Cmd+Shift+P` on macOS)
+- Open the Command Palette (`Ctrl+Shift+P` on Windows/most Linux or `Cmd+Shift+P` on macOS)
 - Type `Open User Settings (JSON)` and select **Preferences: Open User Settings (JSON)**
 
 In the VS Code user settings (`settings.json`), add the following configuration:

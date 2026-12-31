@@ -47,7 +47,7 @@ Benchmarks:
 - precision: FP64
 
 Cache topology:
-```text
+```txt
 |--------------|     |--------------|
 |              |     |              |
 |    HBM3      |     |    HBM3      |   (8 stacks of 24GB = 192GB total HBM3)
@@ -98,7 +98,7 @@ Cache topology:
 
 | Nodes | APU | RAM per node |
 | ----- | --- | ------------ |
-| 1 | 4x AMD MI300A (24 CPU cores per APU; 96 total) | 510GB |
+| 1 | 4x AMD MI300A (24 CPU cores per APU; 96 total) | 512GB |
 
 [Manufacturer website](https://www.amd.com/en/products/accelerators/instinct/mi300/mi300a.html)
 
@@ -114,8 +114,8 @@ If you do not already have an account on COSMA, please follow the instructions [
 
 - MI100 node (`ga004`) is accessible through the `cosma8-shm2` queue.  Use `--gres=gpu:1 --nodelist=ga004` to request the GPU on the MI100 node.
 - MI210 node (`ga006`) is accessible through the `cosma8-shm2` queue.  Use `--gres=gpu:instinct_mi210:1` or `--gres=gpu:1 --nodelist=ga006` to select it.
-- MI300X node (`ga007`) is accessible through the `mi300x` queue (`do018`) or `cosma8-draper` (`dp266`) using `--gpus=N`.
-- MI300A node (`ga008`) is a hybrid node: accessible by direct SSH (`ssh ga008`) during the day (08:00–19:00), and via the `hardwarelab-gpu` queue overnight (see [hybrid nodes](hardwarelab-hybridnodes.md)).
+- MI300X node (`ga007`) is accessible through the `mi300x` queue (HPC Hardware Lab projects) or `cosma8-draper` (DiRAC projects) using `--gpus=N`.
+- MI300A node (`ga008`) is a hybrid node: accessible by direct SSH (`ssh ga008`) during the day (08:00–19:00 UK time), and via the `hardwarelab-gpu` queue overnight (see [hybrid nodes](hardwarelab-hybridnodes.md)).
 
 ### Compiler modules
 
