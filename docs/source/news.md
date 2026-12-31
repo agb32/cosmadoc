@@ -1,5 +1,7 @@
 # COSMA News
 
+20/12/26: mad11 processor updated to P-core
+
 7/12/26: jobeff command installed.
 
 5/11/26: Globus operational again after a few days pause.
