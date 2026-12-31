@@ -111,7 +111,7 @@ You may have access to more than one Kubernetes cluster, for example a GPU clust
 Kubernetes can merge multiple kubeconfig files listed in the `KUBECONFIG` environment variable, separated by colons:
 
 ```bash
-export KUBECONFIG=$HOME/.kube/config:$HOME/ml-intro.yaml:$HOME//test-cluster.yaml
+export KUBECONFIG=$HOME/.kube/config:$HOME/ml-intro.yaml:$HOME/test-cluster.yaml
 ```
 
 You can then move between clusters using `kubectl config use-context`, as shown above.
