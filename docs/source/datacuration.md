@@ -7,7 +7,7 @@ cosma-support to set things up.
 ## Moving data
 
 To copy data between COSMA and other systems, see
-[data transfer](data.md), which covers `rsync`, `scp` and other tools, and
+[data transfer](data.md), which covers 'globus', `rsync`, `scp` and other tools, and
 [Lustre](lustre.md#copying-data-onto-lustre) for copying large files onto
 COSMA's file systems.
 
@@ -27,7 +27,7 @@ is listed on the [data links](links.md) page.
 ## Databases and web front ends
 
 If your data would be more useful through a database or a web interface,
-such as the existing EAGLE and Millennium databases, contact cosma-support to
+such as the existing EAGLE and Millennium databases or the Tessera archive, contact cosma-support to
 discuss it.
 
 ## Long-term storage and archiving

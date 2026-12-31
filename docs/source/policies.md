@@ -13,3 +13,6 @@ There are a number of policies that COSMA users should be aware of, including:
 - Business continuity and disaster recovery plan
 - Responsible AI usage
 - Reservation policy
+- [StorJ Terms of service](storj.md#DiRAC-StorJ-Terms-of-service)
+- [StorJ Privacy policy](storj.md#DiRAC-StorJ-Privacy-Policy)
+- [Virgo disk usage](virgo.md)

@@ -15,7 +15,7 @@ To set a new endpoint (you need to do this for each bucket and project you wish 
 ```
 n) to create a new remote
 name> Give it a name (e.g. mybucket)
-Select the S3 or StorJ backend (option 5 or 41 respectively at the time of writing)
+Select the S3 or StorJ backend (option 5 or 41 respectively at the time of writing, respectively)
 ```
 
 You will then be presented with options specific for the back end.

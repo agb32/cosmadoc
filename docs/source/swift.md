@@ -44,6 +44,10 @@ For a similar effect with mvapich the following is required:
 
 but note that the current module does not yet support mpirun.
 
+`MV2_ENABLE_AFFINITY=0` is required.
+
+With gcc the dependencies for swift are also available:
+
 With openmpi the default binding of processes to cores seems to be wrong for SWIFT. The `--bind-to none` flag is required to use all of the cpus.
 
 With mvapich, `export MV2_ENABLE_AFFINITY=0` is required to use all of the cpus.

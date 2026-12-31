@@ -10,8 +10,8 @@ software.
 COSMA staff can archive directories for you.  Contact cosma-support with:
 
 - the directories to archive, and how much data they hold;
-- whether the originals should be deleted from disk once the archive has been
-  checked;
+- whether the originals will be deleted from disk once the archive has been
+  checked (we will let you do this);
 - how long the data needs to be kept.
 
 You can also manage archiving yourself.  Ask cosma-support to set this up.  If
@@ -33,3 +33,8 @@ Tape storage is long-term, but not permanent: tape hardware is replaced over
 the years, and data must be moved to new systems.  Check from time to time
 that your archived data is still there, and move it to the newest tape system
 when new hardware is bought.
+
+## The TSM Tape Archive
+
+The old TSM Tape Archive (delivered with the COSMA4 system in 2010) last had data transferred onto it in 2017,
+and was retired from service in 2027.  Anything that was stored on it is no longer accessible.

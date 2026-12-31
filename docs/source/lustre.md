@@ -14,7 +14,7 @@ To use Lustre well, it helps to know three things:
   default, every file goes on a single disk.
 - **The `/snap` file systems are not protected** against disk failure.
 
-See [storage](storage.md) for what each file system is for, and its quota.
+See [storage](storage.md) for what each file system is for, and default quotas.
 
 ## Striping
 
@@ -53,6 +53,10 @@ to it:
 lfs setstripe -S 4M -c 8 /cosma8/data/PROJECT/USER/newfile.hdf5
 ```
 
+A C API also exists, so that striping can be performed
+programmatically. However, don't reinvent the wheel, and use e.g. parallel
+HDF5 instead (with correct settings).
+
 Choosing the number of stripes:
 
 - Use more stripes for larger files and for files read or written by many
@@ -60,7 +64,8 @@ Choosing the number of stripes:
 - `-c -1` stripes over every disk.  This can suit a few very large files on
   `/cosma7` or `/cosma8`, but is not a good idea on `/snap8` (where disks have
   no redundancy, so a failure on any OST destroys the whole file).
-- The chunk size (`-S`) must be less than 4GB; 1MB to 16MB is usual.
+- The chunk size (`-S`) must be less than 4GB; 1MB to 16MB is usual (-S 4G won't work).
+Striping too wide can lead to problems (e.g. -c -1 is not a good idea on '/snap8/').
 
 Lustre can also use a **progressive file layout**, in which a file gets more
 stripes as it grows, so that small files stay on one disk and large files are
@@ -99,6 +104,14 @@ down the file system for everyone, including running jobs.
   directory or app space, not on Lustre.
 - Avoid commands that look at every file in a large directory tree, such as
   `ls -lR` or `find` without a narrow search, more often than you need to.
+
+## Redundancy
+
+The /snap7 and /snap8 file systems have no built in redundancy, and so if a
+disk fails, data will be lost. However, it is possible to set up RAID-1
+(mirroring) for data protection on a per-directory or a file-by-file
+basis. The lfs mirror command can be used to do this. 
+
 
 ## Mirroring on /snap7 and /snap8
 
@@ -167,13 +180,13 @@ lfs find /cosma8/data/PROJECT/USER --lazy --printf "%s\n" | awk '{sum+=$1;n+=1}E
 To see your own usage and quota on a Lustre file system:
 
 ```
-lfs quota -u USER -h /cosma8
+lfs quota -u USER -h /FILESYSTEM
 ```
 
-and your project's:
+and the quotas for your projects:
 
 ```
-lfs quota -g GROUP -h /cosma8
+lfs quota -g GROUP -h /FILESYSTEM
 ```
 
 With the `cosma` module loaded, `lfsquota` shows your quota on every Lustre
@@ -190,6 +203,9 @@ The [usage pages](system.md#nightly-batch-and-disk-use) show how much each user 
 is using on each Lustre file system.  Some of this information is updated
 nightly or weekly, so it may not show the last few hours.
 
+## Access permissions
+
+File access permissions can be managed using [access control lists](acl.md).
 ## Sharing files
 
 To give other people access to your files, see
