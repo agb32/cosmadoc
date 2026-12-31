@@ -21,22 +21,6 @@ Modelling and Analysis.
  
 For an overview of the system, see :doc:`cosma` and :doc:`facilities`.
 
-New to COSMA?
--------------
-
-Follow these pages in order to go from no account to running jobs:
-
-1. :doc:`account`: apply for an account through SAFE, with an SSH key and a
-   project code (see :doc:`project`).
-2. :doc:`ssh`: log in for the first time, and set up SSH so you do not have to
-   type passwords repeatedly.
-3. :doc:`firstjob`: run your first batch job, step by step.
-4. :doc:`storage`: where to keep your files, and how much space you have.
-5. :doc:`modules`: find and load compilers, libraries and other software.
-6. :doc:`citizenship`: how to use the shared login nodes and queues fairly.
-
-When something goes wrong, see :doc:`jobproblems`, the :doc:`faq`, or
-:doc:`contact`.
 
 .. note::
 
@@ -55,7 +39,14 @@ When something goes wrong, see :doc:`jobproblems`, the :doc:`faq`, or
    These pages are under active development.  If you see any
    out-of-date or incorrect information, please let us know!
 
-Contents
+
+New to COSMA?
+-------------
+
+Please follow the :doc:'newuser' page to go from getting an account to
+running jobs.
+
+   Contents
 --------
 
 .. toctree::
