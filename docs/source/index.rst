@@ -47,7 +47,7 @@ For an overview of the system, see :doc:`cosma` and :doc:`facilities`.
 New to COSMA?
 -------------
 
-Please follow the :doc:'newuser' page to go from getting an account to
+Please follow the :doc:`newuser` page to go from getting an account to
 running jobs.
 
    Contents
